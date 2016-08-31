@@ -1,7 +1,7 @@
 PostgreSQL  
 
-areaid varchar(32) NOT NULL  
-mac | bigint  
-leadmac | bigint  
-startTS | bigint  
-endTS | bigint  
+areaid | varchar(32) NOT NULL  
+mac | bigint | NOT NULL  
+leadmac | bigint | NULL  
+startTS | bigint | NOT NULL  
+endTS | bigint  | NULL  
